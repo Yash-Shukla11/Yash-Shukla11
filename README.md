@@ -9,16 +9,6 @@
   </a>
 </p>
 
-<!-- Social Links -->
-<p align="center">
-  <a href="https://www.linkedin.com/in/yash-shukla-0a58203a3/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://www.kaggle.com/yashshukla1126" target="_blank">
-    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=Kaggle&logoColor=white" alt="Kaggle"/>
-  </a>
-</p>
-
 <p align="center">
   I am passionate about transforming raw data into actionable insights and building intelligent, predictive models. I specialize in the full machine learning lifecycle—from exploratory data analysis to model deployment.
 </p>
@@ -67,4 +57,17 @@
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yash-Shukla11&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
+</p>
+
+---
+
+<h2 align="center"> 📫 Connect With Me </h2>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/yash-shukla-0a58203a3/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://www.kaggle.com/yashshukla1126" target="_blank">
+    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=Kaggle&logoColor=white" alt="Kaggle"/>
+  </a>
 </p>
